@@ -10,7 +10,7 @@ Original file is located at
 # ============================================================
 # CodeAlpha Internship
 # Task 2: Stock Portfolio Tracker
-# Developed By: Your Name
+# Developed By: Imran Ali Memon
 # Description:
 # This program calculates the total investment value
 # based on user-selected stocks and quantities.
